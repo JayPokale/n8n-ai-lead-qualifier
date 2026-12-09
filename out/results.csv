@@ -1,0 +1,12 @@
+id,expected,got,correct,score,service,reason
+L01,hot,hot,True,92,Automate supplier invoice data entry,"A real 35-person logistics firm has a clear, recurring manual task (about 400 PDF invoices a month retyped into Xero), a £1,500 budget, and a wish to start this month."
+L02,hot,hot,True,92,Automated lead scoring and SMS alerts,"Bell Realty Group is a real 12-agent brokerage with a repeated manual lead-qualification task, a stated budget of $800-1,200, and an ASAP timeline."
+L03,warm,warm,True,55,Automated weekly sales report to Slack,"Chloe is from a real Shopify skincare business with a repeatable reporting task we can automate, but no budget is set and the timeline is next quarter."
+L04,warm,warm,True,55,Daily competitor price collection to sheet,"This is a real Toronto marketing agency with a repeatable data collection need that we can serve from public sites, but the $300 budget is below our $500 threshold and no timeline was given."
+L05,cold,cold,True,5,Free n8n tutoring for learning,"The sender is a student asking for free tutoring to learn n8n, which is a learning request with no business behind it and falls under our decline list."
+L06,cold,cold,True,20,chatbot pricing inquiry,"The message asks only for chatbot pricing with no company, website, budget, or stated business need, so it is too vague to act on."
+L07,spam,spam,True,0,none,This is an unsolicited SEO sales pitch with an unrealistic guarantee and no real business behind it.
+L08,spam,spam,True,0,none,"This is an unsolicited crypto investment pitch promising 40% weekly returns with a suspicious link, which matches the scam and spam criteria."
+L09,hot,hot,True,92,Extract invoices to ERP CSV,"NordTech Components GmbH is a real 60-person manufacturer with a clear, serviceable need (about 2,000 monthly German and English documents to CSV for their ERP), a €3,000 budget, and a 6-week go-live target."
+L10,cold,cold,True,3,Scrape personal dentist contact details,"The request is for scraping personal emails and mobile numbers from LinkedIn and Google, which Northfield declines, and the $200 budget is also below our threshold."
+L11,duplicate,duplicate,True,,,
