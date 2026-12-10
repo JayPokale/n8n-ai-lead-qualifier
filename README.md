@@ -117,4 +117,4 @@ It sends the 11 test leads, records the Slack alerts on port 8788, and writes `o
 
 ## Who built this
 
-Jay Pokale. I build AI automations and data pipelines for small businesses (n8n, Make, Zapier, Python), at a fixed price, in your own accounts. Get in touch: [jaypokale.me](https://jaypokale.me)
+Jay Pokale. I build AI automations and data pipelines for small businesses (n8n, Make, Zapier, Python), at a fixed price, in your own accounts. Get in touch: [jaypokale.me/automation](https://jaypokale.me/automation)
